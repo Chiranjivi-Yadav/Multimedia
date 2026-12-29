@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Image</title>
+<style>
+  body{font-family:Arial;margin:20px;background:#f4f4f4}
+  section{max-width:650px;margin:auto;background:#fff;padding:15px;border-radius:8px}
+  img{max-width:100%;height:auto}
+</style>
+</head>
+<body>
+<section>
+  <h2>Image using &lt;img&gt;</h2>
+  <img src="youngme.jpg" alt="A sample photo" width="600" height="350">
+
+  <h3>Responsive Image using &lt;picture&gt;</h3>
+  <picture>
+    <source media="(max-width:600px)" srcset="small.jpg">
+    <source media="(min-width:601px)" srcset="large.jpg">
+    <img src="youngme.jpg" alt="Responsive image">
+  </picture>
+</section>
+</body>
+</html>
